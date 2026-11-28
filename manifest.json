@@ -1,0 +1,17 @@
+{
+  "name": "AýGep",
+  "short_name": "AýGep",
+  "id": "/aygep/",
+  "start_url": "/aygep/",
+  "scope": "/aygep/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0913",
+  "theme_color": "#0c0913",
+  "description": "AýGep sosyal medya uygulaması",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
